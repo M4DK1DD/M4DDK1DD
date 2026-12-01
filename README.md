@@ -1,6 +1,6 @@
 # Hi there, I'm Jay! 👋
 
-### 🚀 3rd Year Computer Engineering Student & Aspiring Full Stack Developer
+### 🚀 4th Year Computer Engineering Student & Aspiring Full Stack Developer
 
 I’m a builder at heart. My background in **Computer Engineering** gives me a unique perspective on software—I don't just care about the UI; I care about how the data flows through the entire system, from the hardware to the browser.
 
